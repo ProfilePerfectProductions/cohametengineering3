@@ -1,0 +1,143 @@
+export const siteConfig = {
+  name: "Cohamet Engineering",
+  tagline: "Precision Engineering & Machining Since 1972",
+  description:
+    "Your trusted partner for OEM manufacturing. Expert service in quality precision machining, engineered for excellence.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://cohametengineering.co.za",
+  accessControlUrl: "https://oem.cohametengineering.co.za/",
+  established: 1972,
+  badges: ["ISO 9001:2015 Certified", "Level 1 B-BBEE", "51% Black Woman-Owned"],
+  contact: {
+    address: "No 4 Robert Road, Robertville, Roodepoort",
+    // TODO: replace with the real published numbers/addresses
+    phone: "+27 (0)11 000 0000",
+    emailSA: "info@cohametengineering.co.za",
+    emailZambia: "zambia@cohametengineering.co.za",
+    hours: [
+      { day: "Monday – Thursday", time: "07:30 – 16:30" },
+      { day: "Friday", time: "07:30 – 13:30" },
+    ],
+    linkedin: "https://www.linkedin.com/company/cohamet-engineering",
+    mapsQuery: "No 4 Robert Road, Robertville, Roodepoort, South Africa",
+  },
+  nav: [
+    { label: "Home", href: "/" },
+    { label: "About Us", href: "/about-us" },
+    { label: "Services", href: "/services" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "CNC Training", href: "/cnc-training" },
+    { label: "Zambia", href: "/zambia" },
+    { label: "Contact", href: "/contact" },
+  ],
+  pillars: [
+    {
+      title: "Quality",
+      body: "ISO 9001:2015 systems and calibrated equipment behind every job, with quality control built into each phase of manufacture.",
+    },
+    {
+      title: "Precision",
+      body: "Tolerances as tight as 0.0015mm on outer diameters — engineered for OEM specifications that leave no room for error.",
+    },
+    {
+      title: "Competence",
+      body: "Over fifty years of machining experience and a continuously upskilled workforce trained on modern CNC processes.",
+    },
+  ],
+  industries: [
+    "Mining",
+    "Rail",
+    "Agriculture",
+    "Gas & Welding",
+    "Construction",
+    "Power & Transformation",
+  ],
+  companies: [
+    { name: "Actom", logo: "/images/clients/actom.png" },
+    { name: "Bidvest", logo: "/images/clients/bidvest.png" },
+    { name: "Eaton", logo: "/images/clients/eaton.png" },
+    { name: "Everlast Turnstiles", logo: "/images/clients/everlast.png" },
+    { name: "Karo", logo: "/images/clients/karo.png" },
+    { name: "KSB", logo: "/images/clients/ksb.png" },
+    { name: "Motheo Construction Group", logo: "/images/clients/motheo.png" },
+    { name: "Nissan", logo: "/images/clients/nissan.png" },
+  ],
+  services: [
+    { title: "Drilling", body: "Accurate hole-making across materials and depths to exact specification." },
+    { title: "Milling, Contouring & Profiling", body: "Complex geometries and finished surfaces machined to tight tolerance." },
+    { title: "Threading", body: "Internal and external threads cut and verified for OEM fit." },
+    { title: "Assembly", body: "Component assembly and sub-assembly to client drawings." },
+    { title: "Turning, Slotting, Broaching & Pressing", body: "Lathe and press operations for shafts, bushings and keyed parts." },
+    { title: "Bending", body: "Controlled forming for brackets, plate and structural components." },
+    { title: "Welding", body: "Certified welding integrated into fabrication and repair work." },
+    { title: "Cutting Services", body: "Precision cutting to size for downstream machining." },
+    { title: "Component Marking", body: "Traceable part marking for identification and compliance." },
+  ],
+  process: [
+    { step: "01", title: "Specification Review", body: "We confirm drawings, tolerances and materials against your requirements." },
+    { step: "02", title: "Design & Planning", body: "Tooling, fixturing and the machining route are planned for repeatable accuracy." },
+    { step: "03", title: "Precision Manufacturing", body: "Parts are produced on calibrated CNC equipment to spec." },
+    { step: "04", title: "Quality Control", body: "Every part is inspected and verified before it leaves the workshop." },
+  ],
+  gallery: [
+    {
+      title: "Precision Bushings at the Lathe",
+      category: "Facilities",
+      img: "/images/gallery/cohamet-machined-bushings.jpg",
+      alt: "CNC-machined steel bushings in a tray beside a lathe on the Cohamet Engineering workshop floor in Roodepoort",
+    },
+    {
+      title: "Zinc-Plated Threaded Studs",
+      category: "Precision Parts",
+      img: "/images/gallery/cohamet-zinc-plated-threaded-studs.jpg",
+      alt: "Yellow zinc-plated threaded studs precision-machined by Cohamet Engineering",
+    },
+    {
+      title: "Brass Threaded Bolts",
+      category: "Precision Parts",
+      img: "/images/gallery/cohamet-brass-threaded-bolts.jpg",
+      alt: "Brass threaded bolts machined to precise tolerances, arranged in a radial pattern",
+    },
+    {
+      title: "Zinc-Plated Hex Shoulder Studs",
+      category: "Precision Parts",
+      img: "/images/gallery/cohamet-zinc-plated-hex-shoulder-studs.jpg",
+      alt: "Zinc-plated hex shoulder studs with threaded ends, precision-machined in steel",
+    },
+    {
+      title: "Brass Ball-End Fasteners",
+      category: "Precision Parts",
+      img: "/images/gallery/cohamet-brass-ball-end-fasteners.jpg",
+      alt: "Brass ball-end fasteners with rounded heads and machined threads",
+    },
+    {
+      title: "Machined Shouldered Pins",
+      category: "Manufacturing",
+      img: "/images/gallery/cohamet-machined-shouldered-pins.jpg",
+      alt: "A production batch of CNC-machined steel shouldered pins with threaded ends",
+    },
+    {
+      title: "Machined Hex Fittings",
+      category: "Manufacturing",
+      img: "/images/gallery/cohamet-machined-hex-fittings.jpg",
+      alt: "A batch of machined hex fittings with threaded bores produced by Cohamet Engineering",
+    },
+  ],
+  galleryCategories: ["All", "Precision Parts", "Facilities", "Manufacturing"],
+  trainingTypes: ["CNC Operator", "CNC Setter", "Basic Programming", "Advanced Programming"],
+  trainingPhases: [
+    { phase: "Phase 1", title: "CNC Operator", body: "Machine operation, safe set-up and running production parts." },
+    { phase: "Phase 2", title: "CNC Setter", body: "Tooling, work-holding and setting machines for new jobs." },
+    { phase: "Phase 3", title: "Basic Programming", body: "Reading drawings and writing fundamental CNC programs." },
+    { phase: "Phase 4", title: "Advanced Programming", body: "Complex toolpaths, optimisation and multi-axis work." },
+  ],
+  zambiaServices: [
+    "Engineering Spares",
+    "Fire Equipment",
+    "Health & Safety",
+    "ISO 9001:2015 Training",
+    "DIY Online Docs",
+    "Customer Service Training",
+  ],
+};
+
+export type SiteConfig = typeof siteConfig;

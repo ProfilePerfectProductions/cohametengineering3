@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://cohametengineering.co.za
+
+# Sitemaps
+Sitemap: https://cohametengineering.co.za/sitemap.xml
